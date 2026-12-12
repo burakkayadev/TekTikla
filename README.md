@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/cover.gif" alt="TekTıkla: linki yapıştır, kaliteyi seç, indir. Pencerede uygulamanın gerçek kaydı: bir video linki analiz ediliyor, 4K seçiliyor ve indirme başlıyor." width="100%"></p>
+
 # TekTıkla — Medya ve yapay zekâ stüdyosu
 
 > ## 🌙 Veda notu: TekTıkla artık güncelleme almayacak
