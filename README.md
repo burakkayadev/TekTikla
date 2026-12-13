@@ -27,7 +27,7 @@
 >
 > Hoşça kalın, bol üretimli günler dilerim. ☕
 >
-> **Burak** ([@burakkayadev](https://github.com/burakkayadev)) · İsterseniz bir kahve: [buymeacoffee.com/burakkayadev](https://buymeacoffee.com/burakkayadev)
+> **Burak** ([@burakkayadev](https://github.com/burakkayadev)) · [burakkayadev.com](https://burakkayadev.com) · [X](https://x.com/burakkayadev) · [Instagram](https://www.instagram.com/burakkayadev/) · İsterseniz bir kahve: [buymeacoffee.com/burakkayadev](https://buymeacoffee.com/burakkayadev)
 
 ---
 
