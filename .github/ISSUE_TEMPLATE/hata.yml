@@ -1,0 +1,43 @@
+name: Hata bildirimi / Bug report
+description: TekTıkla'daki bir hatayı bildirin. / Report a bug in TekTıkla.
+title: "[Hata / Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **TR** · TekTıkla artık güncelleme almıyor; hata düzeltmesi gelmeyecek. Bildiriminiz aynı sorunu yaşayanlara yol gösterir. İndirme hatalarında önce **Ayarlar › İndirme motorunu güncelle** düğmesini deneyin. Güvenlik açıklarını burada paylaşmayın, [güvenlik politikasındaki](https://github.com/burakkayadev/TekTikla/security/policy) özel bildirim yolunu kullanın. E-posta, telefon ya da parola gibi kişisel bilgi yazmayın.
+
+        **EN** · TekTıkla no longer receives updates; no bug fixes will come. Your report still helps others with the same problem. For download errors, try **Settings › Update the download engine** first. Do not post security vulnerabilities here; use the private reporting path in the [security policy](https://github.com/burakkayadev/TekTikla/security/policy). Do not include personal data such as e-mail addresses, phone numbers or passwords.
+  - type: input
+    id: surum
+    attributes:
+      label: Sürüm / Version
+      placeholder: v3.0.0
+    validations:
+      required: true
+  - type: input
+    id: isletim-sistemi
+    attributes:
+      label: İşletim sistemi / Operating system
+      description: Android uygulamasında Android sürümünü yazın. / For the Android app, give the Android version.
+      placeholder: Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: adimlar
+    attributes:
+      label: Adımlar / Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: beklenen-olan
+    attributes:
+      label: Beklenen ve olan / Expected and actual
+      description: Ne bekliyordunuz, ne oldu? Hata mesajı varsa aynen yazın. / What did you expect, and what happened? Copy any error message exactly.
+    validations:
+      required: true
