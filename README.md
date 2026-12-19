@@ -157,6 +157,8 @@ Free code signing provided by SignPath.io, certificate by SignPath Foundation.
 
 ## English
 
+[Türkçe](#tektıkla--medya-ve-yapay-zekâ-stüdyosu) · **English**
+
 **TekTıkla — Media and AI studio**
 
 > ### Farewell note: TekTıkla will no longer be updated
