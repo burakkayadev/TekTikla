@@ -1,8 +1,10 @@
-<p align="center"><img src="assets/cover.gif" alt="TekTıkla: linki yapıştır, kaliteyi seç, indir. Pencerede uygulamanın gerçek kaydı: bir video linki analiz ediliyor, 4K seçiliyor ve indirme başlıyor." width="100%"></p>
+<p align="center"><img src="assets/cover.gif" alt="TekTıkla: linki yapıştır, kaliteyi seç, indir. Pencerede uygulamanın gerçek kaydı: bir video linki analiz ediliyor, 4K seçiliyor ve indirme başlıyor. / TekTıkla: paste a link, pick a quality, download. A real recording of the app: a video link is analyzed, 4K is selected and the download starts." width="100%"></p>
 
 # TekTıkla — Medya ve yapay zekâ stüdyosu
 
-> ## 🌙 Veda notu: TekTıkla artık güncelleme almayacak
+**Türkçe** · [English](#english)
+
+> ## Veda notu: TekTıkla artık güncelleme almayacak
 >
 > Merhaba,
 >
@@ -150,3 +152,154 @@ server/welcome/     hoş geldin e-postası (Google Apps Script, 13 dil)
 Bu proje MIT Lisansı altında lisanslanmıştır. Ayrıntılar için `LICENSE` dosyasına bakın.
 
 Free code signing provided by SignPath.io, certificate by SignPath Foundation.
+
+---
+
+## English
+
+**TekTıkla — Media and AI studio**
+
+> ### Farewell note: TekTıkla will no longer be updated
+>
+> Hello,
+>
+> Let me say it plainly: **TekTıkla will not get any new versions or updates from now on.** The project ends here. Please don't get me wrong: I'm not giving up software development, and I keep making new apps. This is just the last page of TekTıkla's story.
+>
+> **How did it start?** It all began with a small idea: "Let me paste a link and have it download in one click." In the first days it was only a video downloader. Then, the more I used it, the more new needs came up: an AI that writes summaries, editing that picks Reels clips from a long video, dubbing, thumbnail and image generation, a file converter, a watchlist, use from a phone, an Android app and an image editor. A tool of a few lines turned into a small studio that speaks 13 languages. Every line of it was written with great joy, and often late into the night.
+>
+> **Last version:** [v3.0.0](https://github.com/burakkayadev/TekTikla/releases/tag/v3.0.0). The installer, the portable zip and the Android app stay on that page and can still be downloaded.
+>
+> **What happens from now on? (To be honest)**
+> - There will be no new features or bug fixes.
+> - The download engine (yt-dlp) gets outdated as sites change. In the app, the **Settings › Update the download engine** button usually fixes this without a new version, but at some point some sites may stop working.
+> - The "update available" notice in the app will no longer bring a new version.
+> - Signing in with GitHub and e-mail was not finished; only Google sign-in works. The account was optional anyway: the app works with all its features without one.
+> - Phone use and the Android app work on the same Wi-Fi while TekTıkla is open on the computer. I never had the chance to try the Android app on a real phone, so don't be surprised if something goes wrong.
+>
+> **The source code is open and MIT-licensed.** Anyone who likes the idea and wants to carry it on or make their own version can fork the repository and develop it as they wish.
+>
+> **Thank you.** Heartfelt thanks to everyone who downloaded TekTıkla, tried it, reported bugs, gave it a star and bought me a coffee. The best thing about software is making someone's day a little easier. If TekTıkla made a video, a clip or a minute easier for you, then this work was worth it. See you in new projects.
+>
+> **A small reminder:** Download copyrighted content only for personal use and in line with the sites' rules.
+>
+> Goodbye, and I wish you many productive days.
+>
+> **Burak** ([@burakkayadev](https://github.com/burakkayadev)) · [burakkayadev.com](https://burakkayadev.com) · [X](https://x.com/burakkayadev) · [Instagram](https://www.instagram.com/burakkayadev/) · If you'd like to buy me a coffee: [buymeacoffee.com/burakkayadev](https://buymeacoffee.com/burakkayadev)
+
+**Download · Create · Edit.**
+
+Paste a link (or just copy it) and TekTıkla detects the video; download it in the quality you want, as MP3 or with subtitles. With AI, get a summary of a video without watching it, cut edited Reels/TikTok clips from a long video, generate and edit a thumbnail, dub a video into another language and convert files to other formats. You can use all of it from your phone too. The interface is available in 13 languages.
+
+### Download
+
+**[Download the latest version (Windows 10/11)](https://github.com/burakkayadev/TekTikla/releases/latest)** — download and run the `TekTikla-Setup-<version>.exe` file on that page.
+
+**Android app (optional):** `TekTikla-Android.apk` on the same page. It lets you use TekTıkla on your computer from your phone: scan the QR code to connect, send links from YouTube/Instagram/TikTok with *Share*, and results are saved straight to the Gallery. TekTıkla must be open on the computer and both devices must be on the same Wi-Fi (Android 10 or later). It can also be used without installing the app, from the phone's browser.
+
+### Installation (for users)
+
+Run `TekTikla-Setup-<version>.exe` and press **Install**; that's all:
+
+- No administrator rights are needed; it installs to the `%LOCALAPPDATA%\Programs\TekTıkla` folder and is added to the Start menu and the desktop.
+- On first launch, FFmpeg and (if Node.js is not on the computer) Deno for YouTube are downloaded **automatically**; the user doesn't have to press anything.
+- To uninstall: *Settings > Apps > TekTıkla > Uninstall*.
+- Because the exe is unsigned, Windows SmartScreen may say "Unknown publisher": **More info > Run anyway**.
+- The interface uses Windows' WebView2 component (it comes with Windows 10/11; if it is missing, the installer warns you).
+
+### Features
+
+| Tab | What it does |
+|---|---|
+| **Download** | Analyzes the link: every quality (144p–8K, with estimated sizes), MP4/MKV/WEBM, MP3/M4A/OPUS/FLAC/WAV, the site's subtitles or your own .srt/.vtt/.ass file (embedded / burned into the video / separate .srt), downloading a section, downloading the thumbnail at the highest resolution, listing similar videos. **Playlist / channel:** every video is listed; search and pick the ones you want, or get them all with **Download all**. Quick Download and Quick MP3 download without waiting for the analysis. |
+| **Downloads** | Queue: live progress, speed, time left, cancel, try again, open the file / show in folder. 1–4 jobs at a time. Reels and dubbing jobs appear here too. |
+| **Watchlist** | Videos you'll watch later wait in order and aren't lost even when the app closes. A playlist link adds each video separately; to watch / watched, your own order or shortest first. If you signed in with Google, it pulls your YouTube *Watch later* and *Liked videos* lists in one click. |
+| **Reels** | **Reels from video:** AI reads the speech and finds the moments most likely to be watched, with their scores (also works without a key); each clip is turned into vertical 9:16: smart crop with face tracking, blurred background or center crop, animated captions highlighted word by word (Pop / Karaoke / Box / Clean), a hook title in the first 3 seconds, silence cutting, dynamic zoom, a progress bar, a username watermark, background music that is lowered automatically during speech, social media loudness (-14 LUFS). Each clip gets a cover image and a ready description + tags file. **Reels from idea:** write the idea (or paste your own text), and AI writes the script, voices it with a free Edge voice and fills the scenes with stock video (Pexels, free key), AI images or AI video (Higgsfield, paid). |
+| **Image** | Generate a **thumbnail** or a free-form **image** from an idea: 16:9 YouTube, 9:16 Reels, 1:1, 4:5. The title is always written sharp and bold on top of the image (with correct Turkish capitals), and the text can be changed later in one click. The background can be generated with AI, or you can use the analyzed video's thumbnail or your own image. Services from free to paid: Pollinations (no key), Cloudflare (~95 free per day), Gemini Nano Banana (paid), Higgsfield SOUL (paid). **Edit image:** crop (preset ratios), rotate, flip, straighten; exposure, brightness, contrast, highlights/shadows, temperature, saturation, vibrance, clarity, vignette, grain and auto enhance; 12 filters; text (15 fonts, outline, shadow, boxed label, Turkish capitals), rectangle, circle, arrow, line, emoji, pen/highlighter; pixelate or blur faces, license plates or addresses; layers, undo/redo, before/after. Saves as JPG, PNG, WEBP or AVIF. |
+| **Convert** | Converts images (WEBP, PNG, JPG, AVIF, GIF, BMP, TIFF, ICO, PDF; iPhone HEIC photos open too), video (MP4, WEBM, MKV, MOV, GIF or audio only) and audio (MP3, M4A, WAV, FLAC, OGG, OPUS). Presets (Instagram, WhatsApp, fit for e-mail…), quality and size (Full HD, 2K, 4K, custom), rotate, trim, frame rate, remove/normalize audio (-14 LUFS), mono, remove location and device info, combine images into a single PDF, add a whole folder, before/after comparison. Just drag and drop files onto the window. |
+| **Use from phone** | Use TekTıkla on your computer from your phone's browser on the same Wi-Fi or from the Android app: scan the QR code; the computer does the downloading, Reels, dubbing, converting and image editing, and the result lands on your phone. Only devices on your home network that know the pairing code can connect; it is off by default (sidebar › *Use from phone*). |
+| **Dubbing** | Translates a video into another language and voices it: Edge voices (free, no key) or Gemini TTS (free tier); every sentence is read on time, the original audio is lowered in the background, and the original audio is kept as a second track along with subtitles in the target language. With **ElevenLabs**, dubbing that keeps the speaker's own voice (limited per month and watermarked on the free plan). |
+| **AI Studio** | **Video summary:** by reading the subtitle transcript (or, if there is none, as with X/Twitter, by transcribing the audio on your computer): a one-sentence summary, a general summary, key points and topic tags. **Comment summary:** from the 300 most-liked comments: what people liked, criticism, reported problems and the solutions in the comments, frequently asked questions. **Video ideas:** 6 content ideas with a title, an opening line and a flow, either similar to (not a copy of) a link or from a topic you type. |
+| **AI Subtitles** | If *AI subtitles* is turned on while downloading, the video's speech is translated into the chosen language (Turkish, English, German… 15 languages) and added as subtitles: embedded, burned into the video or as a separate .srt. If the video has no subtitles, the speech is transcribed for free on your computer with Whisper (a ~190 MB model downloads on first use). |
+| **History** | Searchable download history. |
+| **Settings** | Optional account (e-mail, Google or GitHub; everything works without signing up), interface language (13 languages; also asked on first launch), download folder, themes and fonts, collapsible sidebar (Ctrl+B), clipboard watching, parallel downloads, speed limit, default formats, embedding thumbnail/info, SponsorBlock, browser cookies, **Services** (Pollinations, Cloudflare, Pexels, ElevenLabs, Higgsfield keys; each labeled free or paid), yt-dlp and app updates. |
+
+### Publishing a new release
+
+1. Bump `APP_VERSION` in `tektikla/__init__.py` (e.g. `3.1.0`). The update source is `GITHUB_REPO` in the same file.
+2. Build `Kurulum\TekTikla-Setup-3.1.0.exe` and `Kurulum\TekTikla-3.1.0-win64.zip` with **`kurulum_olustur.bat`** (or `build_release.py`).
+3. Optional: build `Kurulum\TekTikla-Android.apk` with `build_apk.py` (requires JDK 21 and the Android SDK; the signing key is not in the repository, it is kept in `D:\Android\keys` and must be backed up).
+4. Commit and push the changes; on GitHub use **Releases > Draft a new release** (or `gh release create v3.1.0 …`): tag `v3.1.0`, attach the three files and publish. The APK must be named exactly `TekTikla-Android.apk`; the QR code in the app points to `releases/latest/download/TekTikla-Android.apk`.
+
+Installed copies of TekTıkla check the latest Release at startup; if there is a new version, "Update available" appears in the sidebar, and the app downloads it in one click (verifying it with SHA-256), installs it silently and restarts. When sites change, Settings > yt-dlp > Update is enough to update just the download engine; there is no need to publish a new version.
+
+### Development
+
+```bash
+kurulum.bat                 # creates .venv and installs the dependencies
+TekTıkla.bat                # runs from source
+kurulum_olustur.bat         # builds Kurulum\TekTikla-Setup-<version>.exe
+```
+
+Diagnostics: `TekTikla.exe --selftest <link> <folder>` tries component setup, analysis, a video download with subtitles and an MP3 download, and writes the result to `<folder>\selftest.txt`.
+
+```
+tektikla.py              entry point
+tektikla/app.py          window (pywebview + WebView2)
+tektikla/api.py          UI ↔ Python bridge, download queue, clipboard watching
+tektikla/web/            UI (index.html, style.css, app.js; studio.js, convert.js, watch.js, editor.js…)
+tektikla/web/editor.js   image editor (WebGL color adjustments, layers, export)
+tektikla/web/remote.js   phone site: HTTP layer that replaces the pywebview bridge
+tektikla/engine.py       download engine (yt-dlp + FFmpeg: quality, MP3, embedding/burning subtitles, sections)
+tektikla/ai.py           AI video summary, comment summary, video ideas
+tektikla/llm.py          AI services (Gemini, Claude Haiku)
+tektikla/subtitles.py    reading, merging and AI translation of timed subtitles, .srt
+tektikla/transcribe.py   speech to text (whisper.cpp)
+tektikla/tools.py        automatic FFmpeg/Deno setup, yt-dlp updates
+tektikla/updater.py      app updates through GitHub Releases
+tektikla/config.py       settings, history, API keys encrypted with DPAPI
+tektikla/studio_api.py   bridge for the Reels / Image / Dubbing tabs, service keys, preview server
+tektikla/reels.py        finding the best moments, clip editing, Reels from idea
+tektikla/captions.py     animated word-by-word captions (ASS)
+tektikla/words.py        word-timed transcript (YouTube subtitles / Whisper), silence cutting
+tektikla/vision.py       face tracking for smart crop (OpenCV downloads on first use)
+tektikla/imagegen.py     image generation and thumbnail design
+tektikla/tts.py          voice-over (Edge, Gemini TTS, ElevenLabs)
+tektikla/dublaj.py       dubbing (translation + timed voice-over / ElevenLabs)
+tektikla/services.py     external service clients (Pollinations, Cloudflare, Pexels, Gemini, ElevenLabs, Higgsfield)
+tektikla/media.py        FFmpeg helpers and the base of queue jobs
+tektikla/convert.py      file converter (Pillow + FFmpeg)
+tektikla/watchlist.py    watchlist
+tektikla/account.py      optional account (Firebase Authentication)
+tektikla/remote.py       use from phone: local network server, pairing code, sending/receiving files
+tektikla/qr.py           QR codes (support, phone connection)
+tektikla/i18n.py         interface language; translations in tektikla/web/i18n/*.json
+dev/i18n_extract.py      collects the strings to translate; dev/i18n/*.txt -> dev/i18n_build.py -> JSON
+installer/setup.py  installer/uninstaller
+build_release.py    builds the app + installer exe
+build_apk.py        builds and signs the Android app (android/)
+server/welcome/     welcome e-mail (Google Apps Script, 13 languages)
+```
+
+### Good to know
+
+- DRM-protected services (Netflix, Disney+, Spotify, etc.) technically cannot be downloaded.
+- For sites that require signing in (e.g. Vimeo, age-restricted videos), sign in in your browser and choose that browser in Settings > Browser cookies.
+- For AI summaries and subtitle translation, choose a service in Settings > Artificial Intelligence:
+  - **Google Gemini (free):** get a key without a credit card at [aistudio.google.com/apikey](https://aistudio.google.com/apikey). On the free tier, Google may use the text you send to improve its products.
+  - **Claude Haiku 5.5:** paid but very cheap; the cost is charged to the key owner's Anthropic account.
+- Speech to text (Whisper) runs entirely on your computer; the audio is not sent anywhere.
+- Studio services (Settings > Services), from free to paid:
+  - **Pollinations:** free images without a key (slow, small logo in the corner); no logo with a free account.
+  - **Cloudflare Workers AI:** ~95 FLUX images per day with a free account.
+  - **Pexels:** vertical stock videos with a free key (Reels from idea).
+  - **Edge voices:** completely free voice-over without a key (Microsoft Edge's online voice service).
+  - **Gemini:** TTS on the free tier; image generation (Nano Banana) is paid.
+  - **ElevenLabs:** on the free plan ~10,000 characters / ~5 min of watermarked dubbing per month, no commercial use; paid after that.
+  - **Higgsfield:** paid only (pay as you go) AI images and video.
+- Smart crop (face tracking) downloads OpenCV (~44 MB) from PyPI on first use.
+- Use from phone works only on the local network; it cannot be reached over the internet. If the phone cannot connect: if Windows asks for permission, allow "Private networks"; if your Wi-Fi network shows as "Public", set it to "Private" in Windows Settings › Network & internet.
+- The image editor does everything on your computer; images are not sent to any service.
+- Download copyrighted content only for personal use and in line with the site's rules.
+
+### License
+This project is licensed under the MIT License. See the `LICENSE` file for details.
